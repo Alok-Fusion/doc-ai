@@ -1,0 +1,9 @@
+pymupdf
+pandas
+numpy
+scikit-learn
+joblib
+openpyxl
+streamlit
+ocrmypdf
+camelot-py[cv]
